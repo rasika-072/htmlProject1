@@ -1,0 +1,61 @@
+<!DOCTYPE HTML>
+<html>
+  <head>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="utf-8">
+    <title>survey-form</title>
+    </head>
+    <body>
+      <h1>freeCodeCamp Survey form</h1>
+      <p>Thank you for taking the time to help us improve the platform</p>
+      <fieldset>
+        <form>
+          <label>Name 
+          <input type="text" placeholder="Enter your Name" name="name" id="name" required></label>
+          <label>Email
+          <input type="email" placeholder="Enter your Email" name="email" id="email" required></label>
+          <label>Age(optional)
+          <input class="vayasu" type="number" min="10" max="99" name="age" id="age" required></label>
+          <label>Which option best describes you current role?
+          <select>
+            <option>Select the current role</option>
+            <option>Student</option>
+            <option>Full time job</option>
+            <option>Full time learner</option>
+            <option>Prefer not to say</option>
+            <option>Other</option></select></label>
+            <label for="recommend" id="recommend" required>Would you recommend freeCodeCamp to a friend?<br>
+            <input  type="radio" name="recommend" value="Definitely">Definitely<br>
+            <input type="radio" name="recommend" value="Maybe">Maybe<br>
+            <input  type="radio" name="recommend" value="Not sure">Notsure
+        </label>
+            <label>What is your favorite feature of free code?
+            <select>
+              <option>Select an option</option>
+              <option>Challenges</option>
+              <option>Projects</option>
+              <option>Community</option>
+              <option>Open source</option>
+              </select></label>
+              <label>What would you like to see improved?(check all that apply)<br>
+                <input type="checkbox">Front-end Projects<br>
+                <input type="checkbox" >Back-end Projects<br>
+                <input type="checkbox">Data Visualization<br>
+                <input type="checkbox">Challenges<br>
+                <input type="checkbox">Gitter help rooms<br>
+                <input type="checkbox">Videos<br>
+                <input type="checkbox">City Meetup<br>
+                <input type="checkbox">Wiki<br>
+                <input type="checkbox">Forum<br>
+                <input type="checkbox">Additional Courses
+              </label>
+              <label>Any comments or suggestions?
+                <textarea type="text" row = "3" cols = "30" placeholder="Enter your comments here.." required></textarea>
+              </label>
+              
+              <label><button type="submit" value=""submit><center>submit</center></button>
+              </button></label>
+              
+             </fieldset> </body>
+
+</html>
